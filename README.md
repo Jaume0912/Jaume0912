@@ -1,6 +1,12 @@
+<div align="center">
+
+![MyDataTraffic](assets/logo-mydatatraffic.png)
+
 ### ⚡ MyDataTraffic
 
 Desarrollo estrategias y bots de trading algorítmico para futuros.
+
+</div>
 
 Un bot no se cansa, no duda y no se deja llevar por el miedo ni por la euforia: aplica siempre la misma lógica, opere la primera vez o la número mil. Eso te permite centrarte en tu día a día —tu trabajo, tu familia, lo que sea— mientras el sistema vigila el mercado y actúa por ti, con la misma disciplina a las tres de la tarde que a las tres de la madrugada.
 
