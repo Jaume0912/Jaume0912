@@ -1,6 +1,10 @@
 <div align="center">
 
-![MyDataTraffic](assets/logo-mydatatraffic.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-mydatatraffic-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-mydatatraffic.png">
+  <img alt="MyDataTraffic" src="assets/logo-mydatatraffic.png">
+</picture>
 
 </div>
 
